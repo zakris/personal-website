@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building this site with plain HTML and CSS — Zakris Pierson</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="/">Zakris Pierson</a>
+    <nav>
+      <a href="/">About</a>
+      <a href="/tech/" aria-current="page">Tech</a>
+      <a href="/life/">Life</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>Building this site with plain HTML and CSS</h1>
+      <p><time datetime="2026-12-29">December 29, 2026</time></p>
+
+      <p>
+        No framework, no build step, no JavaScript. Every page is a single HTML file
+        that shares one small stylesheet, so the whole site loads in a few kilobytes.
+      </p>
+
+      <h2>Structure</h2>
+<pre><code>/
+├── index.html        about page
+├── style.css         shared styles
+├── tech/             technical blog
+└── life/             lifestyle blog</code></pre>
+
+      <p>
+        To add a post, copy an existing post file, edit it, and add a line to the
+        blog's <code>index.html</code>.
+      </p>
+    </article>
+  </main>
+
+  <footer><a href="/tech/">← All tech posts</a></footer>
+</body>
+</html>
