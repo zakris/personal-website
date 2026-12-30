@@ -17,7 +17,7 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-(Links are root-relative, e.g. `/style.css`, so use a local server rather than opening files directly.)
+(Use a local server so folder links like `tech/` resolve to `index.html`.)
 
 ## Add a post
 
@@ -25,7 +25,7 @@ python3 -m http.server 8000
 2. Edit the title, date, and body.
 3. Add a line to the top of the list in `tech/index.html`:
    ```html
-   <li><time datetime="2027-01-05">Jan 5, 2027</time><a href="/tech/my-new-post.html">My new post</a></li>
+   <li><time datetime="2027-01-05">Jan 5, 2027</time><a href="my-new-post.html">My new post</a></li>
    ```
 
 ## Deploy
